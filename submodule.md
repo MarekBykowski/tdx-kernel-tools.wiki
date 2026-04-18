@@ -9,7 +9,7 @@ git push
 
 cd ..
 git add tdx-kernel-tools
-git commit -m "Update tools"
+git commit -m "submodule: update tools"
 ```
 
 When tools changed externally
@@ -20,7 +20,7 @@ git pull origin master
 
 cd ..
 git add tdx-kernel-tools
-git commit -m "Update tools"
+git commit -m "submodule: update tools"
 ```
 
 When you first work
