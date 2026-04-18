@@ -1,4 +1,4 @@
-When YOU change scripts
+When you change scripts
 
 ```
 cd tdx-kernel-tools
